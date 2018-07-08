@@ -2,6 +2,9 @@
 
 For the latest benchmarks, [choose a build in Circle CI](https://circleci.com/gh/bitjson/bitcoin-ts/) and view the results of the `yarn run bench` task.
 
+- [Node.js latest](https://github.com/bitjson/bitcoin-ts/wiki/Benchmarks#nodejs-latest)
+- [Node.js v8 LTS](https://github.com/bitjson/bitcoin-ts/wiki/Benchmarks#nodejs-v8)
+
 # Node.js latest
 
 [Source](https://circleci.com/gh/bitjson/bitcoin-ts/73)
