@@ -1,3 +1,7 @@
+**Last updated: July 8, 2018**
+
+For the latest benchmarks, [choose a build in Circle CI](https://circleci.com/gh/bitjson/bitcoin-ts/) and view the results of the `yarn run bench` task.
+
 # Node.js latest
 
 [Source](https://circleci.com/gh/bitjson/bitcoin-ts/73)
