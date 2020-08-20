@@ -1,1 +1,1 @@
-Welcome to the bitcoin-ts wiki!
+Welcome to the Libauth wiki!
